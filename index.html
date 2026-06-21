@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="L'Empire - High-performance luxury makeup for the Boss Generation. Elevate your presence with cosmetics designed as personal armor.">
+  <title>L'Empire | Power Beauty & Luxury Makeup</title>
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for Luxury UI Elements -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header id="main-header">
+    <div class="header-container">
+      <a href="#hero" class="logo-container">
+        <span class="logo-text">L’EMPIRE</span>
+      </a>
+      
+      <nav id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#bts" class="nav-link">Behind the Scenes</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-outline btn-sm">Join the Empire</a>
+      </div>
+      
+      <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-content container">
+      <div class="hero-badge fade-up">L'Empire Makeup</div>
+      <h1 class="hero-slogan fade-up delay-1">Rule Your Empire</h1>
+      <p class="hero-subtitle fade-up delay-2">High-performance luxury makeup that serves as your professional armor. Formulated for uncompromising quality and lasting command.</p>
+      
+      <!-- Video Teaser Container -->
+      <div class="video-teaser-wrapper fade-up delay-3">
+        <div class="video-frame">
+          <div class="video-overlay-details">
+            <span class="video-badge"><i class="fa-solid fa-circle-play"></i> Teaser Loop</span>
+            <button class="video-control-btn" id="video-mute-toggle" aria-label="Mute/Unmute Video">
+              <i class="fa-solid fa-volume-xmark"></i>
+            </button>
+          </div>
+          <video id="teaser-video" autoplay loop muted playsinline poster="assets/mockups.png">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-applying-red-lipstick-close-up-40356-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <!-- Cinematic Slideshow Fallback (plays if video is blocked/offline) -->
+          <div class="video-fallback-slideshow" id="video-fallback">
+            <div class="fallback-slide active" style="background-image: url('assets/mockups.png');"></div>
+            <div class="fallback-slide" style="background-image: url('assets/palette.png');"></div>
+            <div class="fallback-slide" style="background-image: url('assets/logo.png');"></div>
+            <div class="fallback-overlay"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-actions fade-up delay-4">
+        <a href="#contact" class="btn btn-primary btn-lg">Join the Empire</a>
+        <a href="#features" class="btn btn-link">Discover the Kit <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features & Value Proposition Section -->
+  <section id="features" class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">What Makes Us Unique</span>
+        <h2 class="section-title">The Standard of Power Beauty</h2>
+        <div class="title-divider"></div>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1: Core Values -->
+        <div class="feature-card value-proposition-card">
+          <div class="card-icon-header">
+            <div class="icon-circle">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Core Values</h3>
+          </div>
+          <div class="card-body">
+            <p class="card-intro">We design tools for empowerment and individual sovereignty. We reject shortcuts to celebrate the leader in you.</p>
+            <ul class="values-list">
+              <li>
+                <strong>Empowerment:</strong> Makeup as a tool for self-assurance and personal "armor."
+              </li>
+              <li>
+                <strong>Efficiency:</strong> High-impact, long-wear formulas eliminating the need for touch-ups.
+              </li>
+              <li>
+                <strong>Uncompromising Quality:</strong> Heavy tactile packaging and intensely pigmented formulas.
+              </li>
+              <li>
+                <strong>Individual Sovereignty:</strong> Formulated for the "Main Character" who leads rather than follows.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2: Art Style -->
+        <div class="feature-card art-style-card">
+          <div class="card-icon-header">
+            <div class="icon-circle">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3>Empiring Artistry</h3>
+          </div>
+          <div class="card-body">
+            <div class="brand-monogram-display">
+              <img src="assets/logo.png" alt="L'Empire Monogram Logo" class="brand-monogram-img">
+            </div>
+            <p class="card-intro">Our visual style is a fusion of "Old Money" sophistication and "Clean Girl" minimalism, defined by tactile materials and a classic palette.</p>
+            
+            <div class="palette-grid">
+              <div class="palette-swatch" style="background-color: #4A0E17;" data-color-name="Deep Velvet Burgundy" data-hex="#4A0E17">
+                <span class="swatch-tooltip">Deep Velvet Burgundy (#4A0E17)</span>
+              </div>
+              <div class="palette-swatch" style="background-color: #C5A059;" data-color-name="Antique Gold" data-hex="#C5A059">
+                <span class="swatch-tooltip">Antique Gold (#C5A059)</span>
+              </div>
+              <div class="palette-swatch" style="background-color: #0B0B0B;" data-color-name="Obsidian Black" data-hex="#0B0B0B">
+                <span class="swatch-tooltip">Obsidian Black (#0B0B0B)</span>
+              </div>
+              <div class="palette-swatch" style="background-color: #8C6239;" data-color-name="Sienna Bronze" data-hex="#8C6239">
+                <span class="swatch-tooltip">Sienna Bronze (#8C6239)</span>
+              </div>
+              <div class="palette-swatch" style="background-color: #2B1B17;" data-color-name="Espresso" data-hex="#2B1B17">
+                <span class="swatch-tooltip">Espresso (#2B1B17)</span>
+              </div>
+              <div class="palette-swatch" style="background-color: #F5E8D6;" data-color-name="Champagne Beige" data-hex="#F5E8D6">
+                <span class="swatch-tooltip">Champagne Beige (#F5E8D6)</span>
+              </div>
+            </div>
+            <div class="color-picker-hint">Hover swatches to see colors, click to copy hex code</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Target Audience & Testimonials -->
+        <div class="feature-card community-card">
+          <div class="card-icon-header">
+            <div class="icon-circle">
+              <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <h3>The Boss Generation</h3>
+          </div>
+          <div class="card-body">
+            <div class="audience-profile">
+              <p><strong>Mindset:</strong> Ambitious, goal-oriented, and decisive. Your appearance is part of your professional brand.</p>
+              <p><strong>Pain Point:</strong> Tired of low-quality, flimsy cosmetics that crease and fade. Wasting time on touch-ups is unacceptable.</p>
+            </div>
+            
+            <div class="testimonial-slider-container">
+              <h4>Community Voices</h4>
+              <div class="testimonial-wrapper">
+                <div class="testimonial-slide active">
+                  <p class="quote">"Finally found makeup that speaks to my style. The weight of the lipstick case alone feels like status."</p>
+                  <p class="author">— Sarah K. <span class="title">Corporate Director</span></p>
+                </div>
+                <div class="testimonial-slide">
+                  <p class="quote">"The formulas are bulletproof. I apply it at 7 AM and don't need a single touch-up through back-to-back board meetings."</p>
+                  <p class="author">— Maria G. <span class="title">Tech Founder</span></p>
+                </div>
+                <div class="testimonial-slide">
+                  <p class="quote">"It's not about hiding or transforming; it is pure confidence in a bottle. This is my professional armor."</p>
+                  <p class="author">— Elena R. <span class="title">Managing Partner</span></p>
+                </div>
+              </div>
+              <div class="slider-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BTS: Behind The Scenes Section -->
+  <section id="bts" class="bts-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Behind The Scenes</span>
+        <h2 class="section-title">Crafting the Empire</h2>
+        <div class="title-divider"></div>
+        <p class="section-description">Uncompromised standards, heavy materials, and meticulous design processes. We believe the process should inspire as much confidence as the result.</p>
+      </div>
+
+      <!-- Campaign Banner Highlight -->
+      <div class="campaign-highlight-wrapper">
+        <div class="campaign-img-container">
+          <img src="assets/mockups.png" alt="L'Empire Campaign: Unapologetic Confidence and Main Character Kit" class="campaign-main-img">
+          <div class="campaign-overlay">
+            <div class="campaign-overlay-text">
+              <h3>The Main Character Kit</h3>
+              <p>Heavy glass, smooth metal, and professional-grade formulas. Designed to enhance your presence, not hide it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive BTS Grid -->
+      <div class="bts-grid">
+        <div class="bts-card" data-title="Brand Mockup: Packaging" data-description="Heavy, tactile custom box design with gold debossing and velvet linings. Every box feels like a prize before it is even opened." data-img="assets/mockups.png" data-category="DESIGN">
+          <div class="bts-img-wrapper">
+            <div class="bts-overlay-hover"><i class="fa-solid fa-expand"></i> View Details</div>
+            <!-- Custom stylized layout elements simulating BTS design -->
+            <div class="bts-placeholder-visual concept-packaging">
+              <i class="fa-solid fa-box-open"></i>
+              <span>Packaging Mockup</span>
+            </div>
+          </div>
+          <div class="bts-info">
+            <span class="bts-category">01. Packaging</span>
+            <h4>Brand Mockup: Box Design</h4>
+          </div>
+        </div>
+
+        <div class="bts-card" data-title="Product Testing & Formulation" data-description="Rigorous lab formulation. Testing pigment load, viscosity, and wear-time under thermal cameras and high humidity to guarantee zero fading." data-img="assets/palette.png" data-category="FORMULATION">
+          <div class="bts-img-wrapper">
+            <div class="bts-overlay-hover"><i class="fa-solid fa-expand"></i> View Details</div>
+            <div class="bts-placeholder-visual concept-lab">
+              <i class="fa-solid fa-flask-vial"></i>
+              <span>Formula R&D</span>
+            </div>
+          </div>
+          <div class="bts-info">
+            <span class="bts-category">02. Formulation</span>
+            <h4>Product Testing & Integrity</h4>
+          </div>
+        </div>
+
+        <div class="bts-card" data-title="Design & Concept Moodboard" data-description="Establishing visual alignment between classical Parisian 'Old Money' structural forms and sharp, modern architectural angles." data-img="assets/palette.png" data-category="CONCEPT">
+          <div class="bts-img-wrapper">
+            <div class="bts-overlay-hover"><i class="fa-solid fa-expand"></i> View Details</div>
+            <div class="bts-placeholder-visual concept-moodboard">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>Concept Moodboard</span>
+            </div>
+          </div>
+          <div class="bts-info">
+            <span class="bts-category">03. Concept</span>
+            <h4>Color & Texture Moodboard</h4>
+          </div>
+        </div>
+
+        <div class="bts-card" data-title="Website Wireframe & UX Layout" data-description="Creating a highly responsive, clean-minimal interface that focuses on visual storytelling and frictionless discovery of our hero products." data-img="assets/logo.png" data-category="DIGITAL">
+          <div class="bts-img-wrapper">
+            <div class="bts-overlay-hover"><i class="fa-solid fa-expand"></i> View Details</div>
+            <div class="bts-placeholder-visual concept-wireframe">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span>UX Wireframe Layout</span>
+            </div>
+          </div>
+          <div class="bts-info">
+            <span class="bts-category">04. Digital</span>
+            <h4>Website Mockup Layout</h4>
+          </div>
+        </div>
+
+        <div class="bts-card" data-title="In Production: Heavy Materials" data-description="Precision tooling for lipstick casings and eyeshadow compacts using high-density zinc alloys and double-walled tempered glass." data-img="assets/mockups.png" data-category="PRODUCTION">
+          <div class="bts-img-wrapper">
+            <div class="bts-overlay-hover"><i class="fa-solid fa-expand"></i> View Details</div>
+            <div class="bts-placeholder-visual concept-materials">
+              <i class="fa-solid fa-gears"></i>
+              <span>Heavy Metal Castings</span>
+            </div>
+          </div>
+          <div class="bts-info">
+            <span class="bts-category">05. Materials</span>
+            <h4>Ingredients & Casing Production</h4>
+          </div>
+        </div>
+
+        <div class="bts-card" data-title="Art Direction & Photography Concept" data-description="Developing a high-contrast editorial photography style that emphasizes power, confidence, sharp shadow definition, and rich pigments." data-img="assets/mockups.png" data-category="PHOTOGRAPHY">
+          <div class="bts-img-wrapper">
+            <div class="bts-overlay-hover"><i class="fa-solid fa-expand"></i> View Details</div>
+            <div class="bts-placeholder-visual concept-photography">
+              <i class="fa-solid fa-camera-retro"></i>
+              <span>Editorial Styling</span>
+            </div>
+          </div>
+          <div class="bts-info">
+            <span class="bts-category">06. Art Direction</span>
+            <h4>Editorial Photography Concept</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing & Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container contact-container">
+      <div class="contact-info-block">
+        <span class="section-subtitle">Reserve Your Spot</span>
+        <h2 class="contact-title">Connect With Us</h2>
+        <p class="contact-desc">We welcome those who rule their own domain. Get in touch to receive private previews, custom shading consultations, and exclusive access to the next generation of the L’Empire kit.</p>
+        
+        <div class="founders-info">
+          <div class="founder-card">
+            <div class="founder-avatar">
+              <span>VD</span>
+            </div>
+            <div class="founder-details">
+              <h5>Valentina Dellepiane</h5>
+              <a href="mailto:valentina.dellepiane@lempire.com" class="founder-email"><i class="fa-regular fa-envelope"></i> valentina.dellepiane@lempire.com</a>
+            </div>
+          </div>
+          
+          <div class="founder-card">
+            <div class="founder-avatar">
+              <span>IM</span>
+            </div>
+            <div class="founder-details">
+              <h5>Isabella Morales</h5>
+              <a href="mailto:isabella.morales@lempire.com" class="founder-email"><i class="fa-regular fa-envelope"></i> isabella.morales@lempire.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-form-block">
+        <form id="empire-contact-form" novalidate>
+          <div class="form-group">
+            <label for="user-name">Your Name</label>
+            <div class="input-wrapper">
+              <input type="text" id="user-name" name="name" placeholder="E.g., Charlotte Laurent" required>
+              <i class="fa-regular fa-user input-icon"></i>
+            </div>
+            <span class="error-msg" id="name-error">Name is required</span>
+          </div>
+          
+          <div class="form-group">
+            <label for="user-email">Email Address</label>
+            <div class="input-wrapper">
+              <input type="email" id="user-email" name="email" placeholder="E.g., charlotte@domain.com" required>
+              <i class="fa-regular fa-envelope input-icon"></i>
+            </div>
+            <span class="error-msg" id="email-error">Enter a valid email address</span>
+          </div>
+          
+          <div class="form-group">
+            <label for="user-message">Message <span class="label-optional">(Optional)</span></label>
+            <div class="input-wrapper">
+              <textarea id="user-message" name="message" rows="4" placeholder="Let us know how we can tailor your L'Empire experience..."></textarea>
+              <i class="fa-regular fa-comment-dots input-icon textarea-icon"></i>
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-block btn-shimmer" id="submit-btn">
+            <span>Reserve Your Place In The Empire</span>
+          </button>
+        </form>
+        
+        <!-- Success State Overlay (Hidden by Default) -->
+        <div class="success-overlay" id="success-overlay">
+          <div class="success-content">
+            <div class="success-icon-circle">
+              <i class="fa-solid fa-crown"></i>
+            </div>
+            <h3>Welcome to the Empire</h3>
+            <p>Your request has been received. Valentina or Isabella will contact you personally within 24 hours to finalize your enrollment.</p>
+            <button class="btn btn-outline btn-sm" id="close-success-btn">Return</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="main-footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <span class="footer-logo">L’EMPIRE</span>
+        <p class="footer-tagline">Power Beauty. Your Personal Armor.</p>
+      </div>
+      <div class="footer-right">
+        <p class="designer-credits">Designed by Valentina Dellepiane & Isabella Morales, 5A.</p>
+        <p class="copyright-credits">&copy; 2026 L'Empire. All rights reserved. Personal Sovereignty guaranteed.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Gallery Modal -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <div class="lightbox-content-container">
+      <div class="lightbox-media-wrapper">
+        <img id="lightbox-img" src="" alt="BTS Detail View">
+      </div>
+      <div class="lightbox-info">
+        <span class="lightbox-category" id="lightbox-cat">Category</span>
+        <h3 id="lightbox-title">BTS Detail</h3>
+        <p id="lightbox-desc">Detailed explanation of the brand mockup or formulation process goes here.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System (For Swatch Copying, etc.) -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Custom Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
